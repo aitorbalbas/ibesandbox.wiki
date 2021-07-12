@@ -7,5 +7,10 @@
 |Subnets direction is wrong, it should be /23
 | *Patricio* - Fixed on 12 July
 
+|Aitor Balbas
+|9 July
+|Subnets direction is wrong, it should be /23
+| *Patricio* - Fixed on 12 July
+
 
 
